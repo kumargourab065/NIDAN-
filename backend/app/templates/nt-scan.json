@@ -1,0 +1,54 @@
+{
+  "id": "nt-scan",
+  "templateName": "U/S NT SCAN /1ST TRIMESTER ANOMALY SCAN",
+  "subtitle": "A New Dimension to Medical Imaging",
+  "centreName": "NIDAN DIAGNOSTIC & RESEARCH CENTRE",
+  "patientFields": [
+    { "key": "patientName", "label": "Patient Name", "default": "Mrs. KIRANBALA PATRA" },
+    { "key": "ageGender", "label": "Age/Gender", "default": "36 Years/Female" },
+    { "key": "referBy", "label": "Refer By", "default": "DR P.K ACHARAYA" },
+    { "key": "regCentre", "label": "Reg. Centre", "default": "Nidan-Bapuji Nagar" },
+    { "key": "clientName", "label": "Client Name", "default": "" },
+    { "key": "registrationNo", "label": "Registration No", "default": "2612280101" },
+    { "key": "regDate", "label": "Reg. Date", "default": "28-Dec-26 08:46 AM" },
+    { "key": "reportDate", "label": "Report Date", "default": "28-Dec-26 09:42 AM" }
+  ],
+  "sections": [
+    {
+      "id": "dates",
+      "heading": "L.M.P / P.O.G / E.D.D",
+      "keywords": ["lmp", "pog", "edd", "dates"],
+      "measurementTemplates": [],
+      "textPlaceholder": "datesText",
+      "content": "(L.M.P – 14.10.2026    P.O.G 10WKS  5DAYS    E.D.D-21.07.2027)\nUterus is enlarged, anteverted & gravid showing a viable foetus.",
+      "allowFreeText": true
+    },
+    {
+      "id": "foetal_study",
+      "heading": "FOETAL STUDY",
+      "keywords": ["foetal study", "number", "cardiac activity", "fhr", "movement", "crl", "ga", "amniotic fluid", "placenta", "cervix", "ovaries", "nuchal", "nasal bone"],
+      "measurementTemplates": [],
+      "textPlaceholder": "foetalStudyText",
+      "content": "NUMBER : Single. Viable.\nCARDIAC ACTIVITY : 175 beats /min.\nMOVEMENT : Present.\nC.R.L : 44.7MM  G.A - 11WKS 2DAYS +/-5DAYS. E.D.D- 17.07.2027.\nAMNIOTIC FLUID : Adequate.\nPLACENTA : Developing Posteriorly.\nCERVIX : Normal( 36mm). Internal OS is closed.\nOVARIES : Both ovaries appear normal in size and echotexture.\nNuchal thickness-1.4mm.\nNasal bone is visualized (1.6mm).\nNo e/o omphalocele / gastroschisis.",
+      "allowFreeText": true
+    },
+    {
+      "id": "impression",
+      "heading": "IMPRESSION",
+      "keywords": ["impression", "gestation", "liquor", "conclusion"],
+      "measurementTemplates": [],
+      "textPlaceholder": "impressionText",
+      "content": "INTRAUTERINE GESTATION WITH A SINGLE LIVE & ACTIVE FOETUS OF G.A 11WKS 2DAYS. LIQUOR VOLUME IS ADEQUATE AT PRESENT.",
+      "allowFreeText": true
+    },
+    {
+      "id": "suggestion",
+      "heading": "SUGGESTED",
+      "keywords": ["suggested", "clinical correlation"],
+      "measurementTemplates": [],
+      "textPlaceholder": "suggestionText",
+      "content": "CLINICAL CORRELATION.",
+      "allowFreeText": true
+    }
+  ]
+}

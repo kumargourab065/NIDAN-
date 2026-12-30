@@ -1,0 +1,9 @@
+TEMPLATE: {template_name}
+
+TEMPLATE SECTIONS SCHEMA:
+{template_schema_json}
+
+CURRENT POPULATED REPORT SECTIONS:
+{populated_sections_json}
+
+Audit all populated sections for misplaced findings, spelling mistakes, and medical syntax errors. Return JSON only.

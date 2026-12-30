@@ -1,0 +1,46 @@
+name: nidan
+
+services:
+  nidan-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: nidan-backend
+    ports:
+      - "127.0.0.1:8005:8005"
+    environment:
+      - WHISPER_MODEL=small.en
+      - WHISPER_CACHE_DIR=/app/whisper_models
+      - WHISPER_DEVICE=cpu
+      - WHISPER_COMPUTE_TYPE=int8
+      - DATABASE_URL=postgresql://postgres:system@host.docker.internal:5432/voicedoc_ai
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - GROQ_MODEL=${GROQ_MODEL:-openai/gpt-oss-120b}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./whisper_models:/app/whisper_models
+    networks:
+      - nidan-network
+    restart: unless-stopped
+
+  nidan-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: nidan-frontend
+    ports:
+      - "127.0.0.1:5175:5175"
+    environment:
+      - VITE_BACKEND_URL=http://nidan-backend:8005
+      - VITE_BACKEND_WS_URL=ws://nidan-backend:8005
+    depends_on:
+      - nidan-backend
+    networks:
+      - nidan-network
+    restart: unless-stopped
+
+networks:
+  nidan-network:
+    name: nidan-network
+    driver: bridge

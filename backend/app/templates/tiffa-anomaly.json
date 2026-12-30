@@ -1,0 +1,54 @@
+{
+  "id": "tiffa-anomaly",
+  "templateName": "U/S TIFFA / ANOMALY SCAN",
+  "subtitle": "LIMITED TIFFA SCAN",
+  "centreName": "NIDAN DIAGNOSTIC & RESEARCH CENTRE",
+  "patientFields": [
+    { "key": "patientName", "label": "Patient Name", "default": "Mrs. AMBIKA PRADHAN" },
+    { "key": "ageGender", "label": "Age/Gender", "default": "28 Years/Female" },
+    { "key": "referBy", "label": "Refer By", "default": "DR SWAYAM SIDHA MOHANTY" },
+    { "key": "regCentre", "label": "Reg. Centre", "default": "Nidan-Bapuji Nagar" },
+    { "key": "clientName", "label": "Client Name", "default": "" },
+    { "key": "registrationNo", "label": "Registration No", "default": "2612280056" },
+    { "key": "regDate", "label": "Reg. Date", "default": "28-Dec-26 08:20 AM" },
+    { "key": "reportDate", "label": "Report Date", "default": "29-Dec-26 11:56 AM" }
+  ],
+  "sections": [
+    {
+      "id": "foetus",
+      "heading": "FOETUS",
+      "keywords": ["foetus", "presentation", "movement", "fhr", "lmp", "pog", "edd"],
+      "measurementTemplates": [],
+      "textPlaceholder": "foetusText",
+      "content": "(L.M.P –04.07.2026    P.O.G 25 WKS 3 DAY    E.D.D-10.04.2027)\nShows intra uterine gestation with a single live and active foetus.\nPresentation - Variable. Foetal body movement, limb movements are appreciated and appear normal.\nF.H.R : 146 Beats/min, regular",
+      "allowFreeText": true
+    },
+    {
+      "id": "biometry",
+      "heading": "BIOMETRY",
+      "keywords": ["biometry", "bpd", "hc", "ac", "fl", "cga", "weight", "liquor", "placenta", "cervix"],
+      "measurementTemplates": [],
+      "textPlaceholder": "biometryText",
+      "content": "B P D : 65MM.  26WKS. 2DAYS.\nH C : 241MM.  26WKS. 1DAYS.\nA C : 222MM.  26WKS. 4DAYS.\nF L : 48MM.  26WKS. 3DAYS.\nC.G.A : 26 WKS. 3 DAYS.+/-1WK. E.D.D – 03.04.2027\nWEIGHT : As per FL,AC and BPD (Hadlock) - 945 gms +/- 10%.\nLIQUOR : Adequate.\nPLACENTA : Posterior and not low lying. Grade – 0.\nCERVIX : Not dilated and it measures - (41 mm). Internal OS is closed.\nUmbilical cord show 3 Vessels and normal insertion into placenta.",
+      "allowFreeText": true
+    },
+    {
+      "id": "morphology",
+      "heading": "MORPHOLOGY",
+      "keywords": ["morphology", "situs", "ventricles", "cerebellum", "cisterna magna", "nasal bone", "spine", "stomach", "kidney", "cardia", "lvot", "rvot", "aortic arch", "extremities"],
+      "measurementTemplates": [],
+      "textPlaceholder": "morphologyText",
+      "content": "Situs- Normal\nIntra cranial structures - Lateral ventricles- Normal (width of posterior horn-3.6mm). Cerebellum & Cerebrum-Normal. Transcerebellar distance- 27.9mm. Cisterna magna – Normal (depth- 7.0mm).\nFacial structures- Normal.\nNasal bone is visualized and measures-8 mm.\nTrans occular distance–14.5mm. Inter ocular distance – 14.9mm.\nSpine – Normal.\nStomach bubble is normal.\nKidney & U B are visualized – Normal.\nCardia- 4 chamber view & Diaphragm-Normal.\nLVOT & RVOT –Normal.\nAortic arch – Normal.\nExtremities- Normal.\nNo gross congenital anomalies could be detected.",
+      "allowFreeText": true
+    },
+    {
+      "id": "impression",
+      "heading": "IMPRESSION",
+      "keywords": ["impression", "gestation", "liquor", "anomalies", "conclusion"],
+      "measurementTemplates": [],
+      "textPlaceholder": "impressionText",
+      "content": "INTRAUTERINE GESTATION WITH A SINGLE LIVE FOETUS OF 26 WKS 3 DAYS+1WK. U/S E.D.D- 03.04.2027. LIQUOR VOLUME IS ADEQUATE AT PRESENT. NO GROSS CONGENITAL ANOMALIES DETECTED.",
+      "allowFreeText": true
+    }
+  ]
+}

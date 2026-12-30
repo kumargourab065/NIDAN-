@@ -1,0 +1,72 @@
+{
+  "id": "pelvis-tvs",
+  "templateName": "U/S OF PELVIS + TVS",
+  "subtitle": "U/S FOETAL WELL BEING ( ROUTINE)",
+  "centreName": "NIDAN DIAGNOSTIC & RESEARCH CENTRE",
+  "patientFields": [
+    { "key": "patientName", "label": "Patient Name", "default": "Mrs. ARPITA PANDA" },
+    { "key": "ageGender", "label": "Age/Gender", "default": "38 Years/Female" },
+    { "key": "referBy", "label": "Refer By", "default": "DR SITABHANU RATH" },
+    { "key": "regCentre", "label": "Reg. Centre", "default": "Nidan-Bapuji Nagar" },
+    { "key": "clientName", "label": "Client Name", "default": "" },
+    { "key": "registrationNo", "label": "Registration No", "default": "2612280169" },
+    { "key": "regDate", "label": "Reg. Date", "default": "28-Dec-26 09:20 AM" },
+    { "key": "reportDate", "label": "Report Date", "default": "28-Dec-26 10:00 AM" }
+  ],
+  "sections": [
+    {
+      "id": "bladder",
+      "heading": "URINARY BLADDER",
+      "keywords": ["urinary bladder", "bladder", "wall thickness", "diverticula", "sol"],
+      "measurementTemplates": [],
+      "textPlaceholder": "bladderText",
+      "content": "Wall thickness- Normal. No diverticula/SOL seen in the lumen.",
+      "allowFreeText": true
+    },
+    {
+      "id": "uterus",
+      "heading": "UTERUS",
+      "keywords": ["uterus", "anteverted", "myometrial", "endometrial", "et"],
+      "measurementTemplates": [],
+      "textPlaceholder": "uterusText",
+      "content": "Anteverted. Measures-8.1x4.1x5.3cm. Myometrial echotexture is homogeneous. No myometrial SOL seen. Endometrial thickness measures –9mm.",
+      "allowFreeText": true
+    },
+    {
+      "id": "ovaries",
+      "heading": "OVARIES",
+      "keywords": ["ovaries", "left ovary", "right ovary", "right adnexa", "corpus luteum", "ectopic"],
+      "measurementTemplates": [],
+      "textPlaceholder": "ovariesText",
+      "content": "Left ovary measures–30x13mm and shows a corpus luteum of size 15x11mm.\nRight adnexa shows heterogeneous lesion of size ~ 7.1x5.3cm showing mild vascularity on color doppler study.\nRight ovary is not visualized separately.",
+      "allowFreeText": true
+    },
+    {
+      "id": "pod",
+      "heading": "POUCH OF DOUGLAS",
+      "keywords": ["pod", "pouch of douglas", "free fluid", "hemoperitoneum"],
+      "measurementTemplates": [],
+      "textPlaceholder": "podText",
+      "content": "Mild to moderate fluid seen in POD with floating debris -? Hemoperitoneum.",
+      "allowFreeText": true
+    },
+    {
+      "id": "impression",
+      "heading": "IMPRESSION",
+      "keywords": ["impression", "ectopic", "hemoperitoneum", "conclusion"],
+      "measurementTemplates": [],
+      "textPlaceholder": "impressionText",
+      "content": "RIGHT ADNEXAL HETEROGENEOUS LESION SHOWING MILD VASCULARITY ON COLOR DOPPLER STUDY - S/O RIGHT RUPTURED TUBAL ECTOPIC PREGNANCY. MILD TO MODERATE FLUID IN POD WITH FLOATING DEBRIS -? HEMOPERITONEUM.",
+      "allowFreeText": true
+    },
+    {
+      "id": "suggestion",
+      "heading": "SUGGESTED",
+      "keywords": ["suggested", "clinical correlation"],
+      "measurementTemplates": [],
+      "textPlaceholder": "suggestionText",
+      "content": "CLINICAL CORRELATION.",
+      "allowFreeText": true
+    }
+  ]
+}

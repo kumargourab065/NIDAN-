@@ -1,0 +1,77 @@
+{
+  "id": "kub",
+  "templateName": "U/S K U B",
+  "subtitle": "A New Dimension to Medical Imaging",
+  "centreName": "NIDAN DIAGNOSTIC & RESEARCH CENTRE",
+  "patientFields": [
+    { "key": "patientName", "label": "Patient Name", "default": "Mr. GIRIJA SANKAR MISHRA" },
+    { "key": "ageGender", "label": "Age/Gender", "default": "66 Years/Male" },
+    { "key": "referBy", "label": "Refer By", "default": "DR SELF" },
+    { "key": "regCentre", "label": "Reg. Centre", "default": "Nidan-Bapuji Nagar" },
+    { "key": "clientName", "label": "Client Name", "default": "" },
+    { "key": "registrationNo", "label": "Registration No", "default": "2612280036" },
+    { "key": "regDate", "label": "Reg. Date", "default": "28-Dec-26 08:03 AM" },
+    { "key": "reportDate", "label": "Report Date", "default": "28-Dec-26 09:20 AM" }
+  ],
+  "sections": [
+    {
+      "id": "kidneys",
+      "heading": "KIDNEYS",
+      "keywords": ["kidneys", "kidney", "right kidney", "left kidney", "renal", "cyst", "hydronephrosis", "calculi", "perinephric"],
+      "measurementTemplates": [
+        {
+          "pattern": "Right Kidney measures - {{rightKidneyLength}} x {{rightKidneyWidth}} cm.",
+          "placeholders": ["rightKidneyLength", "rightKidneyWidth"]
+        },
+        {
+          "pattern": "Left Kidney measures - {{leftKidneyLength}} x {{leftKidneyWidth}} cm.",
+          "placeholders": ["leftKidneyLength", "leftKidneyWidth"]
+        }
+      ],
+      "textPlaceholder": "kidneyText",
+      "content": "Right Kidney measures –9.5 x 5.0cm. Left Kidney measures –9.2 x 5.2cm. Parenchymal texture and thickness–normal. Cortico medullary differentiation is maintained. Small simple renal cortical cyst of size 6.3 x 5.7mm is noted in mid pole of right kidney. A tringle shaped an echogenic fluid collection measuring 43 x 22 x 53mm, (vol:-26.9cc) is noted along the lower pole of right kidney in the perinephric spaces-? Nature. No e/o any calculi/ Hydronephrosis seen in both kidneys. Peri renal area-normal. Both ureters are not dilated.",
+      "allowFreeText": true
+    },
+    {
+      "id": "bladder",
+      "heading": "URINARY BLADDER",
+      "keywords": ["urinary bladder", "bladder", "prevoid", "postvoid", "wall thickness"],
+      "measurementTemplates": [],
+      "textPlaceholder": "bladderText",
+      "content": "Distended with mild diffuse UB wall thickening (max. thickness 5.7mm). No diverticula/SOL / calculi seen in lumen. Prevoid-145cc. Postvoid-9cc(Insignificant).",
+      "allowFreeText": true
+    },
+    {
+      "id": "prostate",
+      "heading": "PROSTATE",
+      "keywords": ["prostate", "prostate volume", "prostatomegaly"],
+      "measurementTemplates": [
+        {
+          "pattern": "Enlarged in size, Volume-{{prostateVolume}}cc.",
+          "placeholders": ["prostateVolume"]
+        }
+      ],
+      "textPlaceholder": "prostateText",
+      "content": "Enlarged in size, Volume-35cc. Echotexture is homogenous with regular margin. No focal mass lesion is seen in the prostatic tissue.\nNo free fluid seen in the abdomen and pelvis.",
+      "allowFreeText": true
+    },
+    {
+      "id": "impression",
+      "heading": "IMPRESSION",
+      "keywords": ["impression", "prostatomegaly", "cyst", "conclusion"],
+      "measurementTemplates": [],
+      "textPlaceholder": "impressionText",
+      "content": "TRINGLE SHAPED AN ECHOGENIC FLUID COLLECTION NOTED ALONG THE LOWER POLE OF RIGHT KIDNEY IN THE PERINEPHRIC SPACES-? NATURE. SMALL RIGHT RENAL SIMPLE CORTICAL CYST. GRADE-I PROSTATOMEGALY. MILD DIFFUSE UB WALL THICKENING (NEEDS URINE RE/ME CORRELATIONS).",
+      "allowFreeText": true
+    },
+    {
+      "id": "suggestion",
+      "heading": "SUGGESTED",
+      "keywords": ["suggested", "clinical correlation"],
+      "measurementTemplates": [],
+      "textPlaceholder": "suggestionText",
+      "content": "CLINICAL CORRELATION.",
+      "allowFreeText": true
+    }
+  ]
+}

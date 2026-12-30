@@ -1,0 +1,50 @@
+NIDAN — FUNCTIONAL REQUIREMENTS & IMPLEMENTED FEATURES
+=====================================================
+
+1. MULTI-TEMPLATE REPORT SELECTION
+   - Clicking "New Report" opens a template selector modal with 3 medical templates:
+     1) U/S OF ABDOMEN & PELVIS (backend/templates/abdomen-pelvis.json)
+     2) U/S OF KUB (backend/templates/kub.json)
+     3) U/S OF PELVIS (backend/templates/pelvis.json)
+   - Templates are loaded dynamically from JSON without code changes.
+
+2. LOCAL SPEECH-TO-TEXT (FASTER WHISPER)
+   - Browser MediaRecorder API captures audio with live Web Audio waveform, timer,
+     Start, Pause, Resume, and Stop controls.
+   - Backend FastAPI (/api/transcribe) uses Faster Whisper (base.en, CPU, int8)
+     with VAD silence filtering and immediate temporary audio deletion.
+
+3. GROQ LLM VERIFICATION, CORRECTION & REFACTORING
+   - Dedicated prompts folder: backend/prompts/
+     * verify_and_refactor_system.txt
+     * verify_and_refactor_user.txt
+   - Endpoint: POST /api/verify-and-refactor (backend/llm_verifier.py using groq SDK)
+   - Passes the full selected template schema (all sections, placeholders, and medical units),
+     raw Whisper transcript, and current draft JSON to Groq (llama-3.3-70b-versatile).
+   - Corrects misheard medical words and spelling (e.g., "lever" -> "liver",
+     "hotel van" -> "portal vein").
+   - Resolves spoken self-corrections (e.g., "liver size 13 cm, sorry that is 15 cm" -> 15).
+   - Standardizes medical measurement units (cm, mm, cc, ml) and preserves decimals.
+   - Provides Doctor Feedback listing corrections applied and missing findings (sections
+     with no data yet) before saving a draft.
+   - Strict medical safeguard: never invents normal findings or diagnoses.
+
+4. DICTATION MODES & RICH TEXT EDITING
+   - TipTap A4 medical report editor (70% width) with Bold, Underline, Font Size,
+     Undo/Redo, and unresolved {{placeholder}} highlighting.
+   - Direct Dictation: inserts at cursor (cleanly replacing any {{placeholder}} token).
+   - Smart Dictation: verifies & refactors via Groq LLM, fills placeholders, routes
+     sentences to sections, and displays Doctor Feedback.
+   - Explicit Voice Command Mode (or "command ..." prefix).
+
+5. POSTGRESQL PERSISTENCE (LOCAL DB)
+   - Connected to local PostgreSQL 17 database "voicedoc_ai" (table: report_drafts).
+   - Supports Save Draft, Load Draft, and automatic draft recovery on refresh.
+
+6. PREVIEW, PRINT & PDF EXPORT
+   - A4 Preview modal suppresses empty measurement lines and unresolved {{...}} syntax.
+   - Doctor review confirmation required before Print or Download PDF (html2pdf.js).
+
+7. DOCKER DEPLOYMENT
+   - Two containers: voicedoc-frontend (port 5175) and voicedoc-backend (port 8005).
+   - Dedicated network (voicedoc-network) and Whisper cache volume (voicedoc-whisper-models).

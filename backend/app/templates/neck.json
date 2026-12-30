@@ -1,0 +1,45 @@
+{
+  "id": "neck",
+  "templateName": "U/S NECK",
+  "subtitle": "A New Dimension to Medical Imaging",
+  "centreName": "NIDAN DIAGNOSTIC & RESEARCH CENTRE",
+  "patientFields": [
+    { "key": "patientName", "label": "Patient Name", "default": "Mr. ROHAN KUMAR SAHOO" },
+    { "key": "ageGender", "label": "Age/Gender", "default": "23 Years/Male" },
+    { "key": "referBy", "label": "Refer By", "default": "DR.BHAGYALAXMI" },
+    { "key": "regCentre", "label": "Reg. Centre", "default": "Nidan-Bapuji Nagar" },
+    { "key": "clientName", "label": "Client Name", "default": "" },
+    { "key": "registrationNo", "label": "Registration No", "default": "2612280205" },
+    { "key": "regDate", "label": "Reg. Date", "default": "28-Dec-26 09:41 AM" },
+    { "key": "reportDate", "label": "Report Date", "default": "28-Dec-26 10:55 AM" }
+  ],
+  "sections": [
+    {
+      "id": "thyroid",
+      "heading": "THYROID",
+      "keywords": ["thyroid", "right lobe", "left lobe", "isthmus", "echotexture", "parotid", "submandibular", "cervical nodes"],
+      "measurementTemplates": [],
+      "textPlaceholder": "thyroidText",
+      "content": "B/l thyroid lobes are normal in size and show diffusely heterogeneous parenchymal echotexture. No e/o any cystic change / calcification.\nRight lobe measures : 17x20mm\nLeft lobe measures : 20x20mm\nIsthmus measures : 6.5mm\nB/l parotid and submandibular glands are normal.\nNo significant enlarged/necrotic cervical nodes.\nVascular structures are normal on both sides.",
+      "allowFreeText": true
+    },
+    {
+      "id": "impression",
+      "heading": "IMPRESSION",
+      "keywords": ["impression", "thyroiditis", "conclusion"],
+      "measurementTemplates": [],
+      "textPlaceholder": "impressionText",
+      "content": "DIFFUSELY HETEROGENEOUS THYROID PARENCHYMAL ECHOTEXTURE - TO R/O THYROIDITIS.",
+      "allowFreeText": true
+    },
+    {
+      "id": "suggestion",
+      "heading": "SUGGESTED",
+      "keywords": ["suggested", "tft", "clinical correlation"],
+      "measurementTemplates": [],
+      "textPlaceholder": "suggestionText",
+      "content": "CLINICAL & TFT CORRELATION.",
+      "allowFreeText": true
+    }
+  ]
+}

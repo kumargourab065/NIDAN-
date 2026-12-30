@@ -1,0 +1,150 @@
+{
+  "id": "abdomen-pelvis",
+  "templateName": "U/S OF ABDOMEN & PELVIS",
+  "subtitle": "A New Dimension to Medical Imaging",
+  "centreName": "NIDAN DIAGNOSTIC & RESEARCH CENTRE",
+  "patientFields": [
+    { "key": "patientName", "label": "Patient Name", "default": "Mr. JAIMINI RATH" },
+    { "key": "ageGender", "label": "Age/Gender", "default": "65 Years/Male" },
+    { "key": "referBy", "label": "Refer By", "default": "DR SELF" },
+    { "key": "regCentre", "label": "Reg. Centre", "default": "Nidan-Bapuji Nagar" },
+    { "key": "clientName", "label": "Client Name", "default": "" },
+    { "key": "registrationNo", "label": "Registration No", "default": "2501130132" },
+    { "key": "regDate", "label": "Reg. Date", "default": "13-Jan-25 09:08 AM" },
+    { "key": "reportDate", "label": "Report Date", "default": "13-Jan-25 10:04 AM" }
+  ],
+  "sections": [
+    {
+      "id": "liver",
+      "heading": "LIVER",
+      "keywords": ["liver", "lever", "labor", "liver size", "liver measures", "hepatic", "portal vein", "ihbr"],
+      "measurementTemplates": [
+        {
+          "pattern": "Normal in size ({{liverSize}} cm).",
+          "placeholders": ["liverSize"]
+        }
+      ],
+      "textPlaceholder": "liverText",
+      "content": "Normal in size( 13.3cm ), outline and shows homogenously increased parenchymal echogenicity. No e/o any IHBR dilatation/ focal mass lesion seen. Portal vein is normal.",
+      "allowFreeText": true
+    },
+    {
+      "id": "cbd",
+      "heading": "CBD",
+      "keywords": ["cbd", "common bile duct", "bile duct", "intraductal"],
+      "measurementTemplates": [],
+      "textPlaceholder": "cbdText",
+      "content": "Not dilated. No intraductal calculi noted.",
+      "allowFreeText": true
+    },
+    {
+      "id": "gallbladder",
+      "heading": "GALLBLADDER",
+      "keywords": ["gallbladder", "gall bladder", "gb", "globular"],
+      "measurementTemplates": [],
+      "textPlaceholder": "gallbladderText",
+      "content": "Partially contracted.",
+      "allowFreeText": true
+    },
+    {
+      "id": "pancreas",
+      "heading": "PANCREAS",
+      "keywords": ["pancreas", "pancreatic"],
+      "measurementTemplates": [],
+      "textPlaceholder": "pancreasText",
+      "content": "Fatty infiltration of pancreas. Size-Normal. No e/o any SOL/calcification /Duct dilatation seen.",
+      "allowFreeText": true
+    },
+    {
+      "id": "aorta",
+      "heading": "AORTA & PARA-AORTIC AREA",
+      "keywords": ["aorta", "ivc", "para-aortic", "para aortic", "paraaortic", "retroperitoneum"],
+      "measurementTemplates": [],
+      "textPlaceholder": "aortaText",
+      "content": "Aorta and IVC are normal. No mass lesion in para-aortic area.",
+      "allowFreeText": true
+    },
+    {
+      "id": "spleen",
+      "heading": "SPLEEN",
+      "keywords": ["spleen", "spleen size", "spleen measures", "splenic"],
+      "measurementTemplates": [
+        {
+          "pattern": "Normal in size ({{spleenSize}} cm).",
+          "placeholders": ["spleenSize"]
+        }
+      ],
+      "textPlaceholder": "spleenText",
+      "content": "Normal in size (8.4cm) and echotexture.",
+      "allowFreeText": true
+    },
+    {
+      "id": "kidneys",
+      "heading": "KIDNEYS",
+      "keywords": ["kidneys", "kidney", "right kidney", "left kidney", "renal", "hydronephrosis", "ureters"],
+      "measurementTemplates": [
+        {
+          "pattern": "Right Kidney measures - {{rightKidneyLength}} x {{rightKidneyWidth}} cm.",
+          "placeholders": ["rightKidneyLength", "rightKidneyWidth"]
+        },
+        {
+          "pattern": "Left Kidney measures - {{leftKidneyLength}} x {{leftKidneyWidth}} cm.",
+          "placeholders": ["leftKidneyLength", "leftKidneyWidth"]
+        }
+      ],
+      "textPlaceholder": "kidneyText",
+      "content": "Right Kidney measures - 10 x 4.3 cm. Left Kidney measures - 10.2 x 4.9 cm. Parenchymal texture and thickness - normal. Cortico medullary differentiation is maintained. No e/o any SOL/ calculi / Hydronephrosis seen in both kidneys. Peri renal area-normal. Bilateral Ureters are not dilated.",
+      "allowFreeText": true
+    },
+    {
+      "id": "bladder",
+      "heading": "URINARY BLADDER",
+      "keywords": ["urinary bladder", "bladder", "diverticula"],
+      "measurementTemplates": [],
+      "textPlaceholder": "bladderText",
+      "content": "Distended with normal wall thickness. No diverticula / SOL seen /Calculus in lumen.",
+      "allowFreeText": true
+    },
+    {
+      "id": "prostate",
+      "heading": "PROSTATE",
+      "keywords": ["prostate", "prostate volume", "prostatic"],
+      "measurementTemplates": [
+        {
+          "pattern": "Normal in size, volume-{{prostateVolume}} cc.",
+          "placeholders": ["prostateVolume"]
+        }
+      ],
+      "textPlaceholder": "prostateText",
+      "content": "Normal in size, volume-19cc. Echotexture is homogenous with regular margin. No focal mass lesion is seen in the prostatic tissue.",
+      "allowFreeText": true
+    },
+    {
+      "id": "additional",
+      "heading": "ADDITIONAL FINDINGS",
+      "keywords": ["additional findings", "additional", "iliac fossa", "appendix", "free fluid", "bowel loops"],
+      "measurementTemplates": [],
+      "textPlaceholder": "additionalFindings",
+      "content": "Right iliac fossa shows collapsed bowel loops. Appendix not visualized. No e/o localized abscess/ mass. Surrounding omentum is normal.\nNo free fluid seen in the abdomen and pelvis.",
+      "allowFreeText": true
+    },
+    {
+      "id": "impression",
+      "heading": "IMPRESSION",
+      "keywords": ["impression", "final impression", "conclusion"],
+      "measurementTemplates": [],
+      "textPlaceholder": "impressionText",
+      "content": "Grade-I fatty liver.",
+      "allowFreeText": true
+    },
+    {
+      "id": "suggestion",
+      "heading": "SUGGESTED",
+      "keywords": ["suggested", "suggestion", "suggestions", "recommend", "clinical correlation", "advice"],
+      "measurementTemplates": [],
+      "textPlaceholder": "suggestionText",
+      "content": "Clinical Correlation.",
+      "allowFreeText": true
+    }
+  ]
+}

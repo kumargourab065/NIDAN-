@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Full Abdomen & Pelvis dictation",
+    "templateId": "abdomen-pelvis",
+    "transcript": "Liver measures 13.3 cm. Portal vein is normal. Gallbladder is partially contracted. Pancreas shows fatty infiltration. Spleen measures 8.4 cm. Right kidney measures 10 by 4.3 cm. Left kidney measures 10.2 by 4.9 cm. Prostate volume is 19 cc. Impression Grade-I fatty liver.",
+    "expectedPlaceholders": {
+      "liverSize": "13.3",
+      "spleenSize": "8.4",
+      "rightKidneyLength": "10",
+      "rightKidneyWidth": "4.3",
+      "leftKidneyLength": "10.2",
+      "leftKidneyWidth": "4.9",
+      "prostateVolume": "19"
+    },
+    "expectedSections": ["liver", "gallbladder", "pancreas", "impression"]
+  },
+  {
+    "name": "Whisper mishearing + multi-organ clause",
+    "templateId": "abdomen-pelvis",
+    "transcript": "The labor size in 13.15 cm, CBD is normal, globular is partially contracted.",
+    "expectedPlaceholders": {
+      "liverSize": "13.15"
+    },
+    "expectedSections": ["cbd", "gallbladder"]
+  },
+  {
+    "name": "Kidney & Prostate spoken numbers",
+    "templateId": "abdomen-pelvis",
+    "transcript": "Right kidney measures ten by four point three centimetres. Left kidney measures ten point two by four point nine centimetres. Prostate volume is nineteen cc.",
+    "expectedPlaceholders": {
+      "rightKidneyLength": "10",
+      "rightKidneyWidth": "4.3",
+      "leftKidneyLength": "10.2",
+      "leftKidneyWidth": "4.9",
+      "prostateVolume": "19"
+    },
+    "expectedSections": []
+  }
+]

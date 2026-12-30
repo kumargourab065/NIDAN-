@@ -1,0 +1,12 @@
+TEMPLATE NAME: {template_name}
+
+FULL TEMPLATE SCHEMA (all sections, placeholders, and expected units):
+{template_schema_json}
+
+CURRENT DRAFT STATE (already filled sections/placeholders, if any):
+{current_draft_json}
+
+RAW SPOKEN TRANSCRIPT FROM WHISPER:
+{raw_transcript}
+
+Verify, correct spelling/medical terms, resolve any spoken self-corrections, map into placeholders and sectionTexts, and provide missingFindings and doctorFeedback as JSON.

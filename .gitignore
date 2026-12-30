@@ -1,0 +1,5 @@
+whisper_models/
+.env
+node_modules/
+__pycache__/
+*.pyc

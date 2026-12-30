@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.font-times,
+.font-times *,
+.medical-report-editor .ProseMirror,
+.medical-report-editor .ProseMirror *,
+.medical-report-preview,
+.medical-report-preview * {
+  font-family: 'Times New Roman', Times, serif !important;
+}
+
+.medical-report-editor .ProseMirror {
+  outline: none;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.medical-report-editor .ProseMirror h2,
+.medical-report-preview h2 {
+  font-size: 15px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  color: #0f172a;
+}
+
+.medical-report-editor .ProseMirror h3,
+.medical-report-preview h3 {
+  font-size: 12.5px;
+  font-weight: 700;
+  margin-top: 8px;
+  margin-bottom: 2px;
+  padding-left: 0;
+  color: #0f172a;
+  letter-spacing: 0.01em;
+}
+
+.medical-report-editor .ProseMirror p,
+.medical-report-preview p {
+  margin-top: 0;
+  margin-bottom: 2px;
+  padding-left: 0;
+  min-height: 0.9em;
+}
+
+.medical-report-editor .ProseMirror ul,
+.medical-report-preview ul {
+  list-style-type: disc;
+  padding-left: 22px;
+  margin: 4px 0;
+}
+
+.medical-report-editor .ProseMirror li,
+.medical-report-preview li {
+  margin-bottom: 3px;
+}
+
+.medical-report-editor .ProseMirror li > p,
+.medical-report-preview li > p {
+  margin-bottom: 0;
+  padding-left: 0;
+}
+
+.medical-report-editor .ProseMirror hr,
+.medical-report-preview hr {
+  border: none;
+  border-top: 1.5px solid #cbd5e1;
+  margin: 10px 0;
+}
+
+.unresolved-placeholder {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px dashed #f59e0b;
+  border-radius: 3px;
+  padding: 0 3px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+}
+
+.print-only {
+  display: none;
+}
+
+@page {
+  size: A4;
+  margin: 16mm 18mm;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif !important;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #000000;
+  }
+  .print-only h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .print-only p {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .unresolved-placeholder {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+}
